@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>E-Commerce Store</title>
+<style>
+body{font-family:Arial;padding:20px}
+.product{
+border:1px solid #ccc;
+padding:10px;
+margin:10px;
+width:200px;
+}
+button{
+padding:5px 10px;
+}
+</style>
+</head>
+<body>
+
+<h1>My E-Commerce Store</h1>
+
+<div class="product">
+<h3>Headphones</h3>
+<p>₹999</p>
+<button onclick="addToCart()">Add to Cart</button>
+</div>
+
+<div class="product">
+<h3>Smart Watch</h3>
+<p>₹1999</p>
+<button onclick="addToCart()">Add to Cart</button>
+</div>
+
+<h2>Cart Items: <span id="cart">0</span></h2>
+
+<script>
+let count=0;
+function addToCart(){
+count++;
+document.getElementById("cart").innerText=count;
+}
+</script>
+
+</body>
+</html>
